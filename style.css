@@ -1,0 +1,31 @@
+body{
+    font-family: "Comic Relief", system-ui;
+    background-image: url(fondo.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.card{
+    color: rgb(6, 6, 122);
+    margin-top: 60px;
+    margin-bottom: 20px;
+    background-color: rgb(249, 183, 255);
+}
+h3{
+    color: rgb(6, 6, 122);
+    font-size: 50px;
+}
+h4{
+    color: rgb(6, 6, 122);
+    font-size: 50px;
+}
+
+.btn-eliminar{
+    margin-left: 10px;
+}
+
+#msg-vacio{
+    display: block;
+}
